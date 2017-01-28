@@ -8,6 +8,6 @@
 
 [1]과 [2]는 C:\mecab\ 에 압축을 해제하세요.
 [3]은 php가 설치된 폴더에 그대로 압축을 해제하시고, php.ini에 아래의 내용을 추가하세요.
-`extension=php_mecab.php`
+``extension=php_mecab.php``
 
 한글 형태소 분석과 관련하여 사용할 때 윈도우 환경에서 유용하게 사용하시길 바랍니다.
